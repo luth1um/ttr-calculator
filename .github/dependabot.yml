@@ -8,6 +8,8 @@ updates:
     cooldown:
       default-days: 7
       semver-major-days: 28
+      exclude:
+        - "ttr-calculator-typescript"
     versioning-strategy: increase
     ignore:
       - dependency-name: "@types/node"
